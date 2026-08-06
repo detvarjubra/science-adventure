@@ -21,9 +21,20 @@ På sikt kan samma spelmotor användas för flera världar, exempelvis:
 - Vite
 - Tiled Map Editor
 
+## Kom igång
+
+**Krav:** Node.js 20 eller senare, npm.
+
+```bash
+npm install      # Installera beroenden
+npm run dev      # Starta dev-servern (öppnar på http://localhost:5173)
+npm run build    # Typkontroll + produktionsbygge till dist/
+npm run preview  # Förhandsgranska produktionsbygget lokalt
+```
+
 ## Status
 
-🚧 Projektet är i planeringsfasen.
+🚧 Projektet är under aktiv utveckling.
 
 ## Roadmap
 
